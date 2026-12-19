@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+{{redirect}}
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style"
+          content="black-translucent">
+
+    <meta name="rating" content="General">
+
+    <meta name="author" content="Victoria Scheer">
+    <meta name="description" content="{{t.meta-description}}">
+    <title>Victoria Scheer</title>
+
+    <link rel="canonical" href="{{siteUrl}}{{home}}">
+    <link rel="alternate" hreflang="de" href="{{siteUrl}}/">
+    <link rel="alternate" hreflang="en" href="{{siteUrl}}/en/">
+    <link rel="alternate" hreflang="x-default" href="{{siteUrl}}/">
+
+    <link href="/static/css/bulma.min.css" rel="stylesheet">
+    <link href="/static/css/base.min.css" rel="stylesheet">
+    <link href="/static/css/fonts.min.css" rel="stylesheet">
+    <link href="/static/css/ink.min.css" rel="stylesheet">
+    <link href="/static/css/navigation.min.css" rel="stylesheet">
+    <link href="/static/css/book.min.css" rel="stylesheet">
+    <link href="/static/css/blume.min.css" rel="stylesheet">
+
+    <link rel="apple-touch-icon" sizes="57x57" href="/static/img/favicons/apple-icon-57x57.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="/static/img/favicons/apple-icon-60x60.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="/static/img/favicons/apple-icon-72x72.png">
+    <link rel="apple-touch-icon" sizes="76x76" href="/static/img/favicons/apple-icon-76x76.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="/static/img/favicons/apple-icon-114x114.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="/static/img/favicons/apple-icon-120x120.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="/static/img/favicons/apple-icon-144x144.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="/static/img/favicons/apple-icon-152x152.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/static/img/favicons/apple-icon-180x180.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/static/img/favicons/android-icon-192x192.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/static/img/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="/static/img/favicons/favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/static/img/favicons/favicon-16x16.png">
+    <link rel="manifest" href="/static/img/favicons/manifest.json">
+    <meta name="msapplication-TileColor" content="#ffffff">
+    <meta name="msapplication-TileImage" content="/static/img/favicons/apple-icon-144x144.png">
+    <meta name="theme-color" content="#ffffff">
+  </head>
+  <body>
+    <main>
+{{> ink}}
+{{> navigation}}
+{{> reveal}}
+{{> book}}
+{{> blume}}
+{{> footer}}
+    </main>
+
+    <script defer src="/static/js/navigation.min.js"></script>
+    <script defer src="/static/js/book.min.js"></script>
+    <script defer src="/static/js/blume.min.js"></script>
+    <script defer src="/static/vendor/js/anime.min.js"></script>
+    <script defer src="/static/js/hook.min.js"></script>
+    <script>
+      // Remember an explicit language choice so the German page stops redirecting.
+      document.querySelectorAll('.lang-switch').forEach(function (a) {
+        a.addEventListener('click', function () {
+          try { localStorage.setItem('lang', a.dataset.lang) } catch (e) {}
+        })
+      })
+    </script>
+  </body>
+</html>

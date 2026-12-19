@@ -1,0 +1,44 @@
+<nav class="navbar" role="navigation" aria-label="main navigation">
+  <div class="paperedge-top"
+       style="--background-image: url(/static/img/paper-border.webp)">
+  </div>
+
+  <div class="container px-6">
+    <div class="navbar-brand">
+      <a class="navbar-item" href="{{home}}">
+        <img id="nav-logo" alt="logo" src="/static/img/logo-black.webp">
+      </a>
+
+      <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="navbarBasicExample">
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </a>
+    </div>
+
+    <div id="navbarBasicExample" class="navbar-menu">
+      <div class="navbar-start">
+      </div>
+
+      <div class="navbar-end">
+        <a class="navbar-item is-size-4" href="#{{t.nav-fragment-me}}">
+          <strong>{{t.nav-text-me}}</strong>
+        </a>
+
+        <a class="navbar-item is-size-4" href="#{{t.nav-fragment-projects}}">
+          <strong>{{t.nav-text-projects}}</strong>
+        </a>
+
+        <a class="navbar-item is-size-4" href="#{{t.nav-fragment-mnl}}">
+          <strong>{{t.nav-text-mnl}}</strong>
+        </a>
+
+        <a class="navbar-item is-size-5 lang-switch" href="{{altHome}}"
+           hreflang="{{altLang}}" lang="{{altLang}}" data-lang="{{altLang}}"
+           title="{{altTitle}}">
+          {{altLabel}}
+        </a>
+      </div>
+    </div>
+  </div>
+</nav>

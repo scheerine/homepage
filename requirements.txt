@@ -1,5 +1,0 @@
-Django==5.1.4
-
-# Whitenoise is a cache plugin for Django that handles
-# GZIP compression and cache policy headers
-whitenoise[brotli]==6.8.2
